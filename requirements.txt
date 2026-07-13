@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+anthropic
+pydantic
+python-dotenv
+openai
+qdrant-client
+sentence-transformers
